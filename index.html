@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidas do Futuro — Projeto social</title>
+<meta name="description" content="Vidas do Futuro: projeto social que cuida de crianças e jovens. Seja voluntário, doe e participe dos nossos eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400..600,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f3ebdd'/%3E%3Cpath d='M32 50V30' stroke='%233f6b45' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 34c-10 0-14-7-14-14 9 0 14 5 14 14z' fill='%233f6b45'/%3E%3Cpath d='M32 30c0-9 5-14 14-14 0 8-5 14-14 14z' fill='%23e0a92e'/%3E%3Ccircle cx='32' cy='52' r='4' fill='%23c4493b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Vidas do Futuro — início">
+      <svg width="36" height="36" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#fbf7f0" stroke="rgba(47,58,44,.15)"/><path d="M32 50V30" stroke="#3f6b45" stroke-width="3.5" stroke-linecap="round"/><path d="M32 34c-10 0-14-7-14-14 9 0 14 5 14 14z" fill="#3f6b45"/><path d="M32 30c0-9 5-14 14-14 0 8-5 14-14 14z" fill="#e0a92e"/><circle cx="32" cy="51" r="3.6" fill="#c4493b"/></svg>
+      Vidas do Futuro
+    </a>
+    <nav class="main" aria-label="Principal">
+      <a href="#projeto">O projeto</a>
+      <a href="#voluntario">Voluntários</a>
+      <a href="#evento">Evento</a>
+      <a href="#doacoes">Doações</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#ajudar" class="btn btn-red btn-sm">Quero ajudar</a>
+    </nav>
+    <button class="menu-btn" id="openMenu">Menu</button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <button id="closeMenu">Fechar</button>
+  <a href="#projeto">O projeto</a>
+  <a href="#voluntario">Voluntários</a>
+  <a href="#evento">Evento</a>
+  <a href="#doacoes">Doações</a>
+  <a href="#galeria">Galeria</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="sky-birds" id="sky" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag fade"><i><svg width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.8-8 11-8 11z"/></svg></i>Projeto social para crianças e jovens</span>
+      <h1 class="fade" style="transition-delay:.12s">Cuidar hoje para <em>florescer</em> amanhã.</h1>
+      <p class="lead fade" style="transition-delay:.24s">O Vidas do Futuro planta, todos os dias, pequenas sementes de cuidado, educação e afeto na vida de crianças e jovens da nossa comunidade.</p>
+      <div class="actions fade" style="transition-delay:.36s">
+        <a href="#voluntario" class="btn btn-red">Quero ser voluntário <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="#doacoes" class="btn btn-line">Fazer uma doação</a>
+      </div>
+    </div>
+
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 600 600">
+        <defs>
+          <radialGradient id="sunG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f2c55c"/><stop offset="1" stop-color="#e0a92e"/></radialGradient>
+          <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd8b6"/><stop offset="1" stop-color="#b6c99f"/></linearGradient>
+          <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <mask id="handMask" maskUnits="userSpaceOnUse" x="0" y="380" width="600" height="220"><rect x="0" y="380" width="600" height="190" fill="url(#fadeG)"/></mask>
+          <g id="birdShape">
+            <path class="wl" d="M0 0 C-6 -8 -14 -9 -22 -4 C-14 -4 -7 -2 0 0z" fill="#2f3a2c"/>
+            <path class="wr" d="M0 0 C6 -8 14 -9 22 -4 C14 -4 7 -2 0 0z" fill="#2f3a2c"/>
+            <ellipse cx="0" cy="1" rx="4" ry="2.4" fill="#2f3a2c"/>
+          </g>
+        </defs>
+
+        <!-- sun -->
+        <g class="sun"><circle cx="420" cy="170" r="96" fill="url(#sunG)" opacity=".9"/><circle cx="420" cy="170" r="130" fill="#e0a92e" opacity=".12"/></g>
+
+        <!-- island -->
+        <ellipse cx="300" cy="500" rx="292" ry="66" fill="#b6c99f"/>
+        <ellipse cx="300" cy="486" rx="250" ry="46" fill="#cbd8b6"/>
+        <ellipse cx="300" cy="480" rx="190" ry="30" fill="#d8e2c4" opacity=".7"/>
+
+        <!-- tree -->
+        <g class="tree">
+          <path class="grow" style="--len:220;--d:1.9s;--dur:1.6s" d="M300 452 C297 400 304 350 299 300 C297 270 300 250 300 232" fill="none" stroke="#6b4f3a" stroke-width="13" stroke-linecap="round"/>
+          <path class="grow" style="--len:110;--d:2.7s" d="M300 350 C276 334 255 316 238 288" fill="none" stroke="#6b4f3a" stroke-width="8" stroke-linecap="round"/>
+          <path class="grow" style="--len:110;--d:2.9s" d="M300 318 C326 300 346 284 364 256" fill="none" stroke="#6b4f3a" stroke-width="8" stroke-linecap="round"/>
+          <path class="grow" style="--len:70;--d:3.1s" d="M299 268 C288 250 282 236 279 216" fill="none" stroke="#6b4f3a" stroke-width="6" stroke-linecap="round"/>
+          <!-- branch for perched bird -->
+          <path class="grow" style="--len:90;--d:3.2s" d="M330 296 C360 300 392 298 418 290" fill="none" stroke="#6b4f3a" stroke-width="5" stroke-linecap="round"/>
+
+          <!-- canopy -->
+          <g>
+            <circle class="leaf" style="--d:3.2s" cx="236" cy="262" r="58" fill="#4f7d52"/>
+            <circle class="leaf" style="--d:3.3s" cx="364" cy="236" r="62" fill="#3f6b45"/>
+            <circle class="leaf" style="--d:3.4s" cx="300" cy="196" r="74" fill="#5a8a5b"/>
+            <circle class="leaf" style="--d:3.5s" cx="262" cy="160" r="46" fill="#6f9b67"/>
+            <circle class="leaf" style="--d:3.55s" cx="344" cy="168" r="50" fill="#4f7d52"/>
+            <circle class="leaf" style="--d:3.6s" cx="300" cy="128" r="42" fill="#7fa874"/>
+            <circle class="leaf" style="--d:3.65s" cx="196" cy="226" r="34" fill="#6f9b67"/>
+            <circle class="leaf" style="--d:3.7s" cx="404" cy="200" r="36" fill="#5a8a5b"/>
+            <!-- highlights -->
+            <circle class="leaf" style="--d:3.8s" cx="284" cy="150" r="20" fill="#a9c39a" opacity=".55"/>
+            <circle class="leaf" style="--d:3.85s" cx="350" cy="208" r="16" fill="#a9c39a" opacity=".45"/>
+            <!-- flowers & fruits -->
+            <circle class="leaf" style="--d:4.1s" cx="246" cy="236" r="9" fill="#c4493b"/>
+            <circle class="leaf" style="--d:4.2s" cx="330" cy="150" r="8" fill="#e0a92e"/>
+            <circle class="leaf" style="--d:4.3s" cx="378" cy="248" r="9" fill="#c4493b"/>
+            <circle class="leaf" style="--d:4.35s" cx="282" cy="200" r="7" fill="#f3ebdd"/>
+            <circle class="leaf" style="--d:4.4s" cx="212" cy="214" r="7" fill="#e0a92e"/>
+            <circle class="leaf" style="--d:4.45s" cx="314" cy="110" r="7" fill="#c4493b"/>
+            <circle class="leaf" style="--d:4.5s" cx="402" cy="190" r="7" fill="#f3ebdd"/>
+            <circle class="leaf" style="--d:4.55s" cx="268" cy="272" r="7" fill="#e0a92e"/>
+          </g>
+        </g>
+
+        <!-- hands -->
+        <g mask="url(#handMask)">
+          <g class="hand l"><g transform="translate(0 -44)"><path d="M222 610 C204 566 176 534 160 494 C150 470 160 452 176 456 C190 460 196 480 208 496 C228 512 262 516 300 514 L300 610Z" fill="#d9a77c"/>
+            <path d="M163 482 C170 478 178 478 184 483 M168 466 C174 463 180 464 186 469" stroke="#c08a60" stroke-width="2" fill="none" stroke-linecap="round"/></g></g>
+          <g class="hand r"><g transform="translate(600 -44) scale(-1 1)"><path d="M222 610 C204 566 176 534 160 494 C150 470 160 452 176 456 C190 460 196 480 208 496 C228 512 262 516 300 514 L300 610Z" fill="#8a5a3c"/>
+            <path d="M163 482 C170 478 178 478 184 483 M168 466 C174 463 180 464 186 469" stroke="#6e4329" stroke-width="2" fill="none" stroke-linecap="round"/></g></g>
+        </g>
+        <!-- soil mound & seed -->
+        <ellipse class="soil" cx="300" cy="458" rx="72" ry="17" fill="#7a5a42"/>
+        <ellipse class="soil" cx="300" cy="452" rx="54" ry="10" fill="#8d6a4f"/>
+        <g class="seed"><ellipse cx="300" cy="444" rx="9" ry="12" fill="#8d6a4f"/><ellipse cx="297" cy="440" rx="3" ry="5" fill="#b08866"/></g>
+
+        <!-- perched bird -->
+        <g class="perch">
+          <g transform="translate(402 278)">
+            <path d="M-14 6 C-14 -6 -4 -12 6 -10 C16 -8 20 0 16 8 C10 14 -6 14 -14 6z" fill="#c4493b"/>
+            <path d="M-14 4 L-26 10 L-14 8z" fill="#9c3328"/>
+            <path d="M-6 -2 C0 4 8 4 12 -2" fill="none" stroke="#9c3328" stroke-width="2" stroke-linecap="round"/>
+            <g class="head"><circle cx="12" cy="-12" r="8" fill="#c4493b"/><circle cx="14" cy="-14" r="1.6" fill="#2f3a2c"/><path d="M19 -12 L26 -10 L19 -8z" fill="#e0a92e"/></g>
+            <path d="M0 13 L-1 18 M6 13 L7 18" stroke="#2f3a2c" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<!-- PROJETO -->
+<section class="sec" id="projeto">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="collage rv">
+        <figure class="c1"><img loading="lazy" src="https://images.unsplash.com/photo-1607453998774-d533f65dac99?w=1000&q=75&auto=format&fit=crop" alt="Crianças sorrindo e se abraçando"></figure>
+        <figure class="c2"><img loading="lazy" src="https://images.unsplash.com/photo-1777150895644-2ca253ee1c93?w=700&q=75&auto=format&fit=crop" alt="Mãos plantando uma muda"></figure>
+        <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+          <circle cx="60" cy="60" r="58" fill="#e0a92e"/>
+          <text font-family="Figtree" font-weight="700" font-size="11.5" fill="#2f3a2c" letter-spacing="1.6"><textPath href="#circ">PLANTAR · CUIDAR · FLORESCER · </textPath></text>
+          <path d="M60 76V56" stroke="#3f6b45" stroke-width="3" stroke-linecap="round"/><path d="M60 60c-8 0-11-5-11-11 7 0 11 4 11 11z" fill="#3f6b45"/><path d="M60 57c0-7 4-11 11-11 0 6-4 11-11 11z" fill="#c4493b"/>
+        </svg>
+      </div>
+      <div>
+        <span class="kicker rv">O projeto</span>
+        <h2 class="rv">Toda criança merece um <em>chão firme</em> para crescer.</h2>
+        <p class="txt rv">O Vidas do Futuro nasceu do desejo de estar perto de crianças e jovens que precisam de apoio, escuta e oportunidades. Reunimos voluntários, famílias e parceiros para oferecer atividades, acolhimento e momentos que ficam para a vida toda.</p>
+        <p class="txt rv">Acreditamos que pequenos gestos, repetidos com carinho, mudam histórias — assim como uma semente que, cuidada todos os dias, vira árvore.</p>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar y rv">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 6.5C6 5 9 5 12 7c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 7v12.5"/></svg></div>
+        <h3>Educar</h3>
+        <p>Reforço, leitura e oficinas que despertam curiosidade e abrem caminhos.</p>
+      </article>
+      <article class="pillar r rv" style="transition-delay:.08s">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></svg></div>
+        <h3>Acolher</h3>
+        <p>Um espaço seguro, com escuta e afeto, para crianças, jovens e suas famílias.</p>
+      </article>
+      <article class="pillar g rv" style="transition-delay:.16s">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 21v-9"/><path d="M12 13c-5 0-7-3.5-7-7 4.5 0 7 2.5 7 7z"/><path d="M12 11c0-4.5 2.5-7 7-7 0 3.5-2 7-7 7z"/></svg></div>
+        <h3>Cultivar</h3>
+        <p>Valores, convivência e cuidado com o outro e com o lugar onde vivemos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COMO AJUDAR -->
+<section class="sec help" id="ajudar">
+  <div class="wrap">
+    <div class="help-head">
+      <div>
+        <span class="kicker rv">Como ajudar</span>
+        <h2 class="rv">Tem um jeito de ajudar<br>que é a <em>sua cara</em>.</h2>
+      </div>
+      <p class="txt rv" style="max-width:380px;margin:0">Doando tempo, doando itens ou simplesmente aparecendo no nosso próximo encontro. Toda ajuda faz diferença.</p>
+    </div>
+    <div class="paths">
+      <a href="#voluntario" class="path g rv">
+        <svg class="deco" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#fff"/></svg>
+        <span class="num">Doe seu tempo</span>
+        <h3>Seja voluntário</h3>
+        <p>Ajude em oficinas, eventos, organização ou comunicação.</p>
+        <span class="go">Quero participar <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+      </a>
+      <a href="#evento" class="path r rv" style="transition-delay:.08s">
+        <svg class="deco" viewBox="0 0 100 100"><rect width="100" height="100" rx="30" fill="#fff"/></svg>
+        <span class="num">Venha junto</span>
+        <h3>Participe do evento</h3>
+        <p>Um dia de atividades, música e convivência para toda a família.</p>
+        <span class="go">Ver detalhes <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+      </a>
+      <a href="#doacoes" class="path y rv" style="transition-delay:.16s">
+        <svg class="deco" viewBox="0 0 100 100"><path d="M50 0 L100 100 L0 100z" fill="#fff"/></svg>
+        <span class="num">Doe itens</span>
+        <h3>Ponto de coleta</h3>
+        <p>Alimentos, roupas, livros e material escolar em bom estado.</p>
+        <span class="go">Onde entregar <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTÁRIOS -->
+<section class="sec" id="voluntario">
+  <div class="wrap vol-grid">
+    <div class="vol-side">
+      <span class="kicker rv">Voluntários</span>
+      <h2 class="rv">Faça parte da <em>nossa equipe</em>.</h2>
+      <p class="txt rv">Leva menos de dois minutos. No final, suas respostas viram uma mensagem pronta para o WhatsApp da coordenadora do projeto.</p>
+      <ol class="how rv">
+        <li><b>01</b><div><strong>Preencha o cadastro</strong><span>Seus dados, como quer ajudar e quando pode.</span></div></li>
+        <li><b>02</b><div><strong>Envie pelo WhatsApp</strong><span>A mensagem já sai organizada para a coordenadora.</span></div></li>
+        <li><b>03</b><div><strong>Combine sua primeira atividade</strong><span>A gente responde e encaixa você na equipe.</span></div></li>
+      </ol>
+      <div class="vol-photo rv">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1560220604-1985ebfe28b1?w=1100&q=75&auto=format&fit=crop" alt="Voluntários com camisetas amarelas">
+        <div class="badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#c4493b" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.6-.4 4.6 1.2 5 4.3"/></svg><div><b>Não precisa ter experiência</b>Só vontade de fazer junto.</div></div>
+      </div>
+    </div>
+
+    <div class="reg rv" id="reg">
+      <div class="reg-head">
+        <div><span class="reg-t">Cadastro de voluntário</span><span class="reg-s" id="regLabel">Etapa 1 de 3 · Sobre você</span></div>
+        <span class="reg-count" id="regCount"><b id="regNum">1</b>/3</span>
+      </div>
+      <div class="reg-bar" aria-hidden="true"><i id="regBar"></i></div>
+
+      <form id="volForm" novalidate>
+        <!-- etapa 1 -->
+        <div class="step is-on" data-title="Sobre você" role="group" aria-label="Sobre você">
+          <div class="field full"><label for="vNome">Nome completo</label><input id="vNome" data-rule="nome" autocomplete="name" placeholder="Como você se chama?"><span class="err">Escreva seu nome completo.</span></div>
+          <div class="field"><label for="vTel">WhatsApp</label><input id="vTel" data-rule="tel" inputmode="tel" autocomplete="tel" placeholder="(98) 9 0000-0000"><span class="err">Confira o número com DDD.</span></div>
+          <div class="field"><label for="vIdade">Idade</label><input id="vIdade" data-rule="idade" inputmode="numeric" maxlength="2" placeholder="Ex.: 24"><span class="err">Informe sua idade.</span><span class="hint" id="hintIdade">Menores de 18 anos participam com autorização do responsável.</span></div>
+          <div class="field"><label for="vBairro">Bairro</label><input id="vBairro" data-rule="txt" autocomplete="address-level3" placeholder="Onde você mora?"><span class="err">Informe seu bairro.</span></div>
+          <div class="field"><label for="vEmail">E-mail <span class="opt">(opcional)</span></label><input id="vEmail" data-rule="email" type="email" autocomplete="email" placeholder="voce@email.com"><span class="err">Esse e-mail parece incompleto.</span></div>
+        </div>
+
+        <!-- etapa 2 -->
+        <div class="step" data-title="Como quer ajudar" role="group" aria-label="Como quer ajudar">
+          <div class="field full" data-group>
+            <span class="lbl">Em quais frentes você gostaria de ajudar? <span class="opt">Pode marcar mais de uma.</span></span>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="area" value="Oficinas e reforço"><span>Oficinas e reforço</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Recreação"><span>Recreação</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Organização de eventos"><span>Organização de eventos</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Arrecadação"><span>Arrecadação</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Cozinha e lanche"><span>Cozinha e lanche</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Fotos e redes sociais"><span>Fotos e redes sociais</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Ainda não sei"><span>Ainda não sei</span></label>
+            </div>
+            <span class="err">Escolha pelo menos uma opção.</span>
+          </div>
+          <div class="field full"><label for="vHab">Tem alguma habilidade que queira compartilhar? <span class="opt">(opcional)</span></label><textarea id="vHab" maxlength="300" placeholder="Ex.: toco violão, sou pedagoga, sei fotografar, já fui monitor…"></textarea></div>
+        </div>
+
+        <!-- etapa 3 -->
+        <div class="step" data-title="Disponibilidade" role="group" aria-label="Disponibilidade">
+          <div class="field full" data-group>
+            <span class="lbl">Quais dias você pode?</span>
+            <div class="chips days">
+              <label class="chip"><input type="checkbox" name="dia" value="Seg"><span>Seg</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Ter"><span>Ter</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Qua"><span>Qua</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Qui"><span>Qui</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Sex"><span>Sex</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Sáb"><span>Sáb</span></label>
+              <label class="chip"><input type="checkbox" name="dia" value="Dom"><span>Dom</span></label>
+            </div>
+            <span class="err">Marque pelo menos um dia.</span>
+          </div>
+          <div class="field full" data-group>
+            <span class="lbl">Em qual turno?</span>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="turno" value="Manhã"><span>Manhã</span></label>
+              <label class="chip"><input type="checkbox" name="turno" value="Tarde"><span>Tarde</span></label>
+              <label class="chip"><input type="checkbox" name="turno" value="Noite"><span>Noite</span></label>
+            </div>
+            <span class="err">Marque pelo menos um turno.</span>
+          </div>
+          <div class="field full"><label for="vOrigem">Como conheceu o projeto? <span class="opt">(opcional)</span></label>
+            <select id="vOrigem"><option value="">Selecione</option><option>Instagram</option><option>Indicação de amigo ou familiar</option><option>Em um evento do projeto</option><option>Igreja ou escola</option><option>Outro</option></select></div>
+          <div class="field full" data-group>
+            <label class="check"><input type="checkbox" name="ok" value="sim"><i></i><span>Autorizo a coordenação do Vidas do Futuro a falar comigo pelo WhatsApp sobre o voluntariado.</span></label>
+            <span class="err">Marque para a coordenação poder falar com você.</span>
+          </div>
+        </div>
+
+        <div class="reg-nav">
+          <button type="button" class="back" id="regBack"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 8H3M7 4L3 8l4 4"/></svg>Voltar</button>
+          <button type="submit" class="btn btn-green" id="regNext">Continuar <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
+        <p class="reg-safe"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Seus dados vão apenas para a coordenação do projeto.</p>
+      </form>
+
+      <!-- final -->
+      <div class="reg-done" id="regDone" hidden>
+        <div class="done-top">
+          <span class="done-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div><h3 id="doneTitle">Tudo pronto!</h3><p>Confira e envie para a coordenadora.</p></div>
+        </div>
+        <dl class="sum" id="doneSum"></dl>
+        <div class="linkbox">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg>
+          <input id="doneLink" readonly aria-label="Link do WhatsApp gerado">
+          <button type="button" id="doneCopy">Copiar link</button>
+        </div>
+        <a class="btn btn-green" id="doneSend" href="#" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3z"/></svg>Enviar para a coordenadora</a>
+        <button type="button" class="done-edit" id="doneEdit">Editar respostas</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTO -->
+<section class="sec event" id="evento">
+  <div class="wrap event-grid">
+    <div>
+      <span class="kicker rv">Próximo evento</span>
+      <h2 class="rv">Um dia para <em>celebrar</em> juntos.</h2>
+      <p class="txt rv">Brincadeiras, oficinas, lanche e muita convivência. Um encontro aberto à comunidade para conhecer o projeto de perto — traga a família.</p>
+      <div class="datecard rv">
+        <div class="cal"><div class="m">EM BREVE</div><div class="d">--</div><div class="w">data a definir</div></div>
+        <div class="ev-info">
+          <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Horário a confirmar</span></div>
+          <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Local a confirmar · São Luís – MA</span></div>
+          <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></svg><span>Entrada gratuita</span></div>
+        </div>
+      </div>
+      <div class="actions rv">
+        <a class="btn btn-red" data-wa="Olá! Quero confirmar presença no próximo evento do Vidas do Futuro." href="#">Confirmar presença</a>
+        <a class="btn btn-line" data-ig href="#">Acompanhar no Instagram</a>
+      </div>
+    </div>
+    <div class="ev-photo rv">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1533222535026-754c501569dd?w=1100&q=75&auto=format&fit=crop" alt="Crianças brincando no campo">
+      <div class="agenda">
+        <div><b>Manhã</b><span>Acolhida e brincadeiras</span></div>
+        <div><b>Meio-dia</b><span>Lanche coletivo</span></div>
+        <div><b>Tarde</b><span>Oficinas e apresentações</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOAÇÕES -->
+<section class="sec" id="doacoes">
+  <div class="wrap don-grid">
+    <div>
+      <span class="kicker rv">Doações</span>
+      <h2 class="rv">O que você pode <em>doar</em>.</h2>
+      <p class="txt rv">Tudo o que chega ao ponto de coleta é separado pelos voluntários e entregue às famílias atendidas pelo projeto.</p>
+      <div class="items">
+        <div class="item rv"><i style="background:rgba(224,169,46,.18);color:#a87808"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 9h14l-1.2 10.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></i><div>Alimentos<small>Não perecíveis</small></div></div>
+        <div class="item rv"><i style="background:rgba(196,73,59,.13);color:#c4493b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M8 4l4 2 4-2 4 4-3 3v9H7v-9L4 8z"/></svg></i><div>Roupas e calçados<small>Infantis e juvenis</small></div></div>
+        <div class="item rv"><i style="background:rgba(63,107,69,.13);color:#3f6b45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5C6.5 4.3 9 4.3 12 6c3-1.7 5.5-1.7 8-.5V18c-2.5-1.2-5-1.2-8 .5-3-1.7-5.5-1.7-8-.5z"/></svg></i><div>Livros e gibis<small>Em bom estado</small></div></div>
+        <div class="item rv"><i style="background:rgba(224,169,46,.18);color:#a87808"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M13 6l5 5"/></svg></i><div>Material escolar<small>Cadernos, lápis, mochilas</small></div></div>
+        <div class="item rv"><i style="background:rgba(196,73,59,.13);color:#c4493b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M4.5 9.5c5 1 10 1 15 0M4.5 14.5c5-1 10-1 15 0"/></svg></i><div>Brinquedos<small>Funcionando e limpos</small></div></div>
+        <div class="item rv"><i style="background:rgba(63,107,69,.13);color:#3f6b45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 3h8v4l-2 2v11H10V9L8 7z"/></svg></i><div>Higiene pessoal<small>Sabonete, escova, pasta</small></div></div>
+      </div>
+    </div>
+    <aside class="place rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=1100&q=75&auto=format&fit=crop" alt="Sacolas de doações de alimentos"></div>
+      <div class="body">
+        <h3>Ponto de coleta</h3>
+        <dl>
+          <div><dt>Endereço</dt><dd>A confirmar · São Luís – MA</dd></div>
+          <div><dt>Dias</dt><dd>A confirmar</dd></div>
+          <div><dt>Horário</dt><dd>A confirmar</dd></div>
+        </dl>
+        <a class="btn btn-green" data-wa="Olá! Quero fazer uma doação para o Vidas do Futuro. Onde posso entregar?" href="#">Combinar minha doação</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="sec help" id="galeria">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <span class="kicker rv">Galeria</span>
+        <h2 class="rv">Conheça o projeto <em>de perto</em>.</h2>
+      </div>
+      <a class="btn btn-line rv" data-ig href="#">Ver mais no Instagram</a>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="sec final">
+  <div class="sky-birds" id="sky2" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative;z-index:3">
+    <h2 class="rv">Uma semente de cada vez, um futuro <em>inteiro</em>.</h2>
+    <p class="rv">Venha plantar com a gente. Seu tempo, sua doação ou sua presença já fazem parte dessa história.</p>
+    <div class="actions rv">
+      <a href="#voluntario" class="btn btn-red">Quero ser voluntário</a>
+      <a href="#doacoes" class="btn btn-line">Quero doar</a>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C240 10 480 10 720 45 C960 80 1200 70 1440 30 L1440 90 L0 90z" fill="#3f6b45"/></svg>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#" class="logo"><svg width="34" height="34" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#fbf7f0"/><path d="M32 50V30" stroke="#3f6b45" stroke-width="3.5" stroke-linecap="round"/><path d="M32 34c-10 0-14-7-14-14 9 0 14 5 14 14z" fill="#3f6b45"/><path d="M32 30c0-9 5-14 14-14 0 8-5 14-14 14z" fill="#e0a92e"/><circle cx="32" cy="51" r="3.6" fill="#c4493b"/></svg>Vidas do Futuro</a>
+        <p>Projeto social que cuida de crianças e jovens em São Luís – MA.</p>
+      </div>
+      <div><h4>Navegação</h4><a href="#projeto">O projeto</a><a href="#voluntario">Voluntários</a><a href="#evento">Evento</a><a href="#doacoes">Doações</a><a href="#galeria">Galeria</a></div>
+      <div><h4>Fale com a gente</h4><a data-ig href="#">Instagram</a><a data-wa="Olá! Vim pelo site do Vidas do Futuro." href="#">WhatsApp</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Vidas do Futuro</span>
+      <a href="https://wa.me/5598991231854" target="_blank" rel="noopener">Site por Thiago Rodrigues</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
