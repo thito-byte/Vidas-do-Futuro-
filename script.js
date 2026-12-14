@@ -14,23 +14,21 @@ document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(a.dataset.
 
 /* galeria */
 const fotos = [
-  ['1513086670993-297187d3a281', 'Menina regando uma árvore'],
-  ['1488521787991-ed7bbaae773c', 'Crianças sorrindo'],
-  ['1598335624134-5bceb5de202d', 'Plantio de árvore'],
-  ['1585735197098-b96a813183c6', 'Dois meninos sorrindo'],
-  ['1542815760-9558be153655', 'Mutirão de plantio'],
-  ['1787385974057-18d07d504d81', 'Criança com chapéu de palha'],
-  ['1776660913956-213dc8e7e1af', 'Crianças sentadas ao ar livre'],
-  ['1621353417044-d9585aee7346', 'Meninas perto de uma árvore'],
-  ['1547496614-d145e2fa88ed', 'Meninos sorrindo'],
-  ['1599059813005-11265ba4b4ce', 'Voluntários organizando doações'],
-  ['1677128354559-62814c7d07e2', 'Crianças brincando numa árvore'],
-  ['1758599668203-05ee0bca83ef', 'Voluntária sorrindo']
+  ['g02-emocao', 'Coordenadora emocionada durante a festa', 800, 1201],
+  ['g03-abraco-voluntario', 'Voluntário recebendo um abraço', 800, 1429],
+  ['g06-abraco', 'Abraço apertado na coordenadora', 800, 1110],
+  ['g09-organizacao', 'Camisa da organização da festa', 608, 704],
+  ['g07-danca', 'Criança dançando na rua', 800, 667],
+  ['g04-boneca', 'Criança segurando a boneca que ganhou', 800, 636],
+  ['g10-coordenadora', 'Coordenadora diante dos balões', 800, 1201],
+  ['g05-camisas', 'Camisas da Festa das Crianças', 800, 540],
+  ['g08-ilustracao-baloes', 'Ilustração com balões da festa', 800, 1200],
+  ['g01-ilustracao', 'Ilustração da coordenadora emocionada', 800, 1200],
+  ['g11-ilustracao-sorriso', 'Ilustração da coordenadora sorrindo', 800, 1200]
 ];
-const ratios = ['3/4','1/1','4/5','3/4','1/1','4/5','1/1','3/4','4/5','1/1','3/4','1/1'];
-document.getElementById('gallery').innerHTML = fotos.map(([id, alt], i) =>
+document.getElementById('gallery').innerHTML = fotos.map(([id, alt, w, h], i) =>
   `<a class="g-item rv" href="${CONFIG.instagram}" target="_blank" rel="noopener" style="transition-delay:${(i % 4) * .06}s">
-     <img loading="lazy" style="aspect-ratio:${ratios[i]};object-fit:cover" src="https://images.unsplash.com/photo-${id}?w=600&q=70&auto=format&fit=crop" alt="${alt}">
+     <img loading="lazy" decoding="async" width="${w}" height="${h}" src="img/${id}.webp" alt="${alt}">
      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Ver no Instagram</span>
    </a>`).join('');
 
